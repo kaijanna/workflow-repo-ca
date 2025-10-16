@@ -6,3 +6,4 @@ const MESSAGES = {
 };
 
 export default MESSAGES;
+// test husky pre-commit
