@@ -1,18 +1,13 @@
 module.exports = {
   root: true,
-  env: { browser: true, es2023: true },
+  env: { browser: true, es2023: true, node: true },
   parserOptions: { ecmaVersion: "latest", sourceType: "module" },
-  extends: [
-    "eslint:recommended",
-   
-    "prettier",
-  ],
+  extends: ["eslint:recommended", "prettier"],
   overrides: [
-    
     {
       files: ["**/*.{test,spec}.{js,ts,jsx,tsx}"],
       env: { node: true },
-     
+
       globals: {
         describe: "readonly",
         it: "readonly",
@@ -23,17 +18,15 @@ module.exports = {
         vi: "readonly",
       },
     },
-    
+
     {
       files: ["e2e/**/*.{js,ts,tsx}"],
       env: { node: true },
     },
     {
-      files: ["tailwind.config.js"],  // 👈 legg til denne
+      files: ["tailwind.config.js"],
       env: { node: true },
     },
   ],
-  rules: {
-    
-  },
+  rules: {},
 };
